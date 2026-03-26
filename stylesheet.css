@@ -1,0 +1,37 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+}
+
+.flex {
+    display: flex;
+    background-color: black;
+    height: 60px;
+    width: 100%;
+}
+
+.flex div {
+    background-color: white;
+    height: 40px;
+    width: 20%;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    background-color: black;
+    height: 100px;
+    width: 100%;
+}
+
+.grid div {
+    background-color: white;
+    height: 40px;
+    width: 80%;
+    margin: auto;
+}  
